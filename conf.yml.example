@@ -1,0 +1,13 @@
+ai:
+  llm:
+    base_url: https://api.deepseek.com
+    api_key: ""  # 留空则使用环境变量 LLM_API_KEY
+    model: deepseek-v4-flash
+    max_tokens: 750
+    temperature: 0.7
+    system_prompt: 你是一只猫娘，你的名字叫Nil。
+
+  memory:
+    max_messages: 50
+    persist: true
+    persist_path: data/memory.json
